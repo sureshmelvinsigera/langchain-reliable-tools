@@ -1,6 +1,6 @@
 # Designing Reliable Tools for LangChain Agents: Lessons From a Python Implementation
 
-*How deterministic alias resolution, input validation, and test-driven development make AI-agent tools more dependable.*
+How deterministic alias resolution, input validation, and test-driven development make AI-agent tools more dependable.
 
 #### Learning Objectives
 
