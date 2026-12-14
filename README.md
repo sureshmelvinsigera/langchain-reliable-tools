@@ -71,13 +71,13 @@ Never commit `.env` or credentials. `.env` is already in `.gitignore`.
 - On a fresh virtual environment (Python 3.13, `langchain` 1.6.0, `langchain-openai` 1.8.10, `pytest` 9.2.0), all 12 tests in `tests/test_policy.py` pass with both `python -m pytest` and `pytest`.
 - A GitHub Actions workflow runs the same tests on Python 3.11 and 3.12 for each push and pull request.
 
-## What has not been verified
+## Limitations and next steps
 
-- How the LangChain runtime surfaces the tool's `ValueError` to the model, and whether the agent recovers from it.
-- That a language model always selects this tool or supplies sensible arguments. That needs agent-level tests and live-model evaluations.
-- Dependency versions are specified as ranges, not locked.
+- Tests cover `lookup_policy()` only. Next: agent-level tests showing how LangChain surfaces the tool's `ValueError`.
+- Model behavior (tool selection, argument quality) needs live-model evaluations.
+- Dependencies are range-pinned, not locked.
 
-The code is an educational example with fictional data, not a production service.
+Educational example with fictional data, not a production service.
 
 ## License
 
